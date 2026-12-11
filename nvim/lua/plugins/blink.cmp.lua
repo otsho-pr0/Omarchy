@@ -25,8 +25,6 @@ return {
 			default = { "lsp", "path", "buffer" },
 		},
 
-		signature = { enabled = true },
-
 		fuzzy = { implementation = "prefer_rust_with_warning" }
 	},
 	opts_extend = { "sources.default" }

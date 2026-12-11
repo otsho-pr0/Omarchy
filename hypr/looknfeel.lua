@@ -2,15 +2,15 @@
 
 hl.config({
 	general = {
-		gaps_in = 2,
+		gaps_in = 1,
 		gaps_out = 1,
 		border_size = 1
 	},
 	decoration = {
 		rounding = 6,
-		dim_inactive = true,
-		dim_strength = 0.1,
-		active_opacity = 0.9
+		fullscreen_opacity = 0.9,
+		active_opacity = 0.9,
+		inactive_opacity = 0.9
 	}
 })
 
