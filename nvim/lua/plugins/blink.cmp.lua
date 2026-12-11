@@ -1,5 +1,4 @@
-return
-{
+return {
 	"saghen/blink.cmp",
 
 	version = "1.*",
@@ -7,27 +6,24 @@ return
 	---@module "blink.cmp"
 	---@type blink.cmp.Config
 	opts = {
-		keymap =
-			{
-				preset = "default",
-				["<Tab>"] = { "accept", "fallback" },
-				["<C-k>"] = { "select_prev", "fallback" },
-				["<C-j>"] = { "select_next", "fallback" },
-				["<C-Space>"] = { "show", "show_documentation", "hide_documentation" }
-			},
+		keymap = {
+			preset = "default",
+			["<Tab>"] = { "accept", "fallback" },
+			["<C-k>"] = { "select_prev", "fallback" },
+			["<C-j>"] = { "select_next", "fallback" },
+			["<C-Space>"] = { "show", "show_documentation", "hide_documentation" }
+		},
 
 		appearance = { nerd_font_variant = "normal" },
 
-		completion =
-			{
-				documentation = { auto_show = true },
-				ghost_text = { enabled = true }
-			},
+		completion = {
+			documentation = { auto_show = true },
+			ghost_text = { enabled = true }
+		},
 
-		sources =
-			{
-				default = { "lsp", "path", "buffer" },
-			},
+		sources = {
+			default = { "lsp", "path", "buffer" },
+		},
 
 		signature = { enabled = true },
 
