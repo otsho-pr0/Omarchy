@@ -3,14 +3,14 @@ return
 	"Civitasv/cmake-tools.nvim",
 	keys =
 	{
-		{ "<leader>cb", "<cmd>CMakeBuild<CR>" },
-		{ "<leader>cg", "<cmd>CMakeGenerate<CR>" },
-		{ "<leader>csbty", "<cmd>CMakeSelectBuildType<CR>" },
-		{ "<leader>csbta", "<cmd>CMakeSelectBuildTarget<CR>" },
-		{ "<leader>csbp", "<cmd>CMakeSelectBuildPreset<CR>" },
-		{ "<leader>cslt", "<cmd>CMakeSelectLaunchTarget<CR>" },
-		{ "<leader>cr", "<cmd>CMakeRun<CR>" },
-		{ "<leader>cd", "<cmd>CMakeDebug<CR>" }
+		{ "<leader>cmb", "<cmd>CMakeBuild<CR>" },
+		{ "<leader>cmg", "<cmd>CMakeGenerate<CR>" },
+		{ "<leader>cmsbty", "<cmd>CMakeSelectBuildType<CR>" },
+		{ "<leader>cmsbta", "<cmd>CMakeSelectBuildTarget<CR>" },
+		{ "<leader>cmsbp", "<cmd>CMakeSelectBuildPreset<CR>" },
+		{ "<leader>cmslt", "<cmd>CMakeSelectLaunchTarget<CR>" },
+		{ "<leader>cmr", "<cmd>CMakeRun<CR>" },
+		{ "<leader>cmd", "<cmd>CMakeDebug<CR>" },
 	},
 	opts =
 	{
@@ -22,11 +22,15 @@ return
 		cmake_dap_configuration =
 		{
 			name = "cpp",
-			type = "codelldb",
+			type = "cppdbg",
 			request = "launch",
 			stopOnEntry = false,
 			runInTerminal = true,
 			console = "integratedTerminal"
+		},
+		cmake_runner =
+		{
+			name = "toggleterm"
 		}
 	}
 }
