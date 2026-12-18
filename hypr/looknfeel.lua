@@ -14,6 +14,22 @@ hl.config({
 	}
 })
 
+local function get_color(key, fallback)
+	local path = os.getenv("HOME") .. "/.local/state/omarchy/current/theme/colors.toml"
+	local f = io.open(path, "r")
+	if not f then return fallback end
+	local content = f:read("*a")
+	f:close()
+	local hex = content:match(key .. '%s*=%s*"#?(%x%x%x%x%x%x)"')
+	return hex and ("rgb(" .. hex .. ")") or fallback
+end
+
+hl.window_rule({
+	name = "tiled-fullscreen-border",
+	match = { fullscreen_state_client = 2 },
+	border_color = get_color("red", "rgb(FF9999)"),
+})
+
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients
 -- o.transparent_window("my-app")
