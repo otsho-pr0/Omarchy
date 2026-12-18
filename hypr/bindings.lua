@@ -3,6 +3,8 @@
 
 hl.unbind("SUPER + SHIFT + B")
 hl.unbind("SUPER + SHIFT + ALT + B")
+hl.unbind("SUPER + CTRL + Z")
+hl.unbind("SUPER + CTRL + ALT + Z")
 o.bind("SUPER + SHIFT + D", "Free Download Manager", "fdm")
 
 -- See current bindings and descriptions:
