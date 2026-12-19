@@ -8,3 +8,5 @@ vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
 vim.opt.softtabstop = 4
 vim.opt.expandtab = false
+
+vim.filetype.add { extension = { hlsl = "hlsl", csp = "html", json = "jsonc" } }

@@ -11,7 +11,9 @@ hl.unbind("SUPER + code:61")
 hl.unbind("SUPER + ALT + code:61")
 hl.unbind("SUPER + W")
 hl.unbind("SUPER + O")
-o.bind("SUPER + SHIFT + D", "Free Download Manager", "fdm")
+
+o.bind("SUPER + SHIFT + D", "Discord", "omarchy-launch-webapp \"https://discord.com/app\"")
+o.bind("SUPER + SHIFT + I", "Instagram", "omarchy-launch-webapp \"https://instagram.com\"")
 
 -- See current bindings and descriptions:
 --   omarchy menu keybindings --print

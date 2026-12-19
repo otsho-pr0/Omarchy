@@ -2,6 +2,10 @@ return {
 	"neovim/nvim-lspconfig",
 	opts = {
 		servers = {
+			qmlls = {
+				cmd = { "qmlls6" },
+				filetypes = { "qml", "qmljs" },
+			},
 			clangd = {
 				cmd = {
 					"clangd",
