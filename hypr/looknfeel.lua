@@ -30,6 +30,13 @@ hl.window_rule({
 	border_color = get_color("red", "rgb(FF9999)"),
 })
 
+hl.window_rule({
+	name = "cap-floating-windows",
+	match = { float = true },
+	max_size = { "monitor_w*0.85", "monitor_h*0.85" },
+	center = true,
+})
+
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients
 -- o.transparent_window("my-app")
