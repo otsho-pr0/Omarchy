@@ -3,6 +3,7 @@
 
 hl.config({
 	input = {
+		kb_layout = "es,ara",
 		sensitivity = -0.20,
 		accel_profile = "flat",
 		touchpad = {

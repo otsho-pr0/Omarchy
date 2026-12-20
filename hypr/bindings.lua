@@ -11,10 +11,18 @@ hl.unbind("SUPER + code:61")
 hl.unbind("SUPER + ALT + code:61")
 hl.unbind("SUPER + W")
 hl.unbind("SUPER + O")
+hl.unbind("ALT + SPACE")
+hl.unbind("ALT + Alt_R")
+hl.unbind("ISO_Level3_Shift")
+
+o.rebind("SUPER + SHIFT + I", "Instagram", "omarchy-launch-webapp https://instagram.com")
+o.rebind("SUPER + SHIFT + P", "Proton Mail", "omarchy-launch-webapp https://mail.proton.me")
+o.rebind("SUPER + SHIFT + G", "Github", "omarchy-launch-webapp https://github.com")
 
 o.bind("SUPER + SHIFT + D", "Discord", "omarchy-launch-webapp https://discord.com/app")
-o.bind("SUPER + SHIFT + I", "Instagram", "omarchy-launch-webapp https://instagram.com")
-o.rebind("SUPER + SHIFT + P", "Proton Mail", "omarchy-launch-webapp https://mail.proton.me")
+o.bind("ALT + CTRL + SPACE", "Switch keyboard layout", "hyprctl switchxkblayout all next")
+o.bind("Menu", "Start dictation (push-to-talk)", "omarchy dictation start")
+o.bind("Menu", "Stop dictation (push-to-talk)", "omarchy dictation stop", { release = true })
 
 -- See current bindings and descriptions:
 --   omarchy menu keybindings --print
