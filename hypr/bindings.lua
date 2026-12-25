@@ -15,6 +15,7 @@ hl.unbind("ALT + SPACE")
 hl.unbind("ALT + Alt_R")
 hl.unbind("ISO_Level3_Shift")
 
+o.rebind("SUPER + SHIFT + S", "Capture screen region", "omarchy capture screenshot region")
 o.rebind("SUPER + SHIFT + I", "Instagram", "omarchy-launch-webapp https://instagram.com")
 o.rebind("SUPER + SHIFT + P", "Proton Mail", "omarchy-launch-webapp https://mail.proton.me")
 o.rebind("SUPER + SHIFT + G", "Github", "omarchy-launch-webapp https://github.com")
